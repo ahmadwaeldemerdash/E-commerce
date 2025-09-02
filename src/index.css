@@ -1,0 +1,84 @@
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/fonts/Poppins-Regular.ttf');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/fonts/Poppins-SemiBold.ttf');
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Poppins';
+  src: url('./assets/fonts/Poppins-Bold.ttf');
+  font-weight: 700;
+}
+/* Oswald Regular */
+@font-face {
+  font-family: 'Oswald';
+  src: url('./assets/fonts/Oswald-Regular.ttf');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Oswald';
+  src: url('./assets/fonts/Oswald-SemiBold.ttf');
+  font-weight: 600;
+}
+@font-face {
+  font-family: 'Oswald';
+  src: url('./assets/fonts/Oswald-Bold.ttf');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('./assets/fonts/Satoshi-Variable.ttf');
+  font-weight: 700;
+}
+
+@theme{
+    --font-Poppins: Poppins, "sans-serif";
+    --font-Oswald: Oswald, "sans-serif";
+    --font-Satoshi: Satoshi, "sans-serif"
+    
+}
+
+
+@import "tailwindcss";
+
+
+
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    interpolate-size: allow-keywords;
+  }
+}
+
+/* Initial (closed) state */
+details::details-content {
+  opacity: 0;
+  
+  overflow-y: clip;
+  transition: content-visibility 0.3s allow-discrete, opacity 0.1s, block-size 0.3s;
+}
+
+/* Opened state */
+details[open]::details-content {
+  opacity: 1;
+  block-size: auto;
+}
+
+details > summary{
+  list-style: none;
+}
+
+
+.rc-slider-handle:focus,
+.rc-slider-handle:focus-visible,
+.rc-slider-handle:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.rc-slider-handle {
+  -webkit-tap-highlight-color: black;
+}
