@@ -33,40 +33,40 @@ function Footer() {
           </div>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-5 grid-rows-2  md:grid-rows-1 gap-8">
-          <div className="flex flex-col gap-2">
-            <span className="text-lg tracking-[0.15rem] font-Poppins">COMPANY</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">About</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Features</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Works</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Career</span>
+          <div className="flex flex-col gap-2 md:text-base">
+            <span className="text-base tracking-[0.15rem] font-Poppins">COMPANY</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">About</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Features</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Works</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Career</span>
           </div>
 
-          <div className="flex flex-col gap-2">
-            <span className="text-lg tracking-[0.15rem] font-Poppins">Help</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Customer Support</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Delivery Details</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Terms & Conditions</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Privacy Policy</span>
+          <div className="flex flex-col gap-2 md:text-base">
+            <span className="md:text-base tracking-[0.15rem] font-Poppins">Help</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Customer Support</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Delivery Details</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Terms & Conditions</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Privacy Policy</span>
           </div>
 
-          <div className="flex flex-col gap-2">
-            <span className="text-lg tracking-[0.15rem] font-Poppins">FAQ</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Account</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Manage Deliveries</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Orders</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Payment</span>
+          <div className="flex flex-col gap-2 md:text-base">
+            <span className="text-base tracking-[0.15rem] font-Poppins">FAQ</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Account</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Manage Deliveries</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Orders</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Payment</span>
           </div>
 
-          <div className="flex flex-col gap-2">
-            <span className="text-lg tracking-[0.15rem] font-Poppins">RESOURCES</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Free eBook</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">Development Tutorial</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500 w-full">How to - Blog</span>
-            <span className="text-sm md:text-lg font-Poppins text-gray-500">Youtube Playlist</span>
+          <div className="flex flex-col gap-2 md:text-base">
+            <span className="text-base tracking-[0.15rem] font-Poppins">RESOURCES</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Free eBook</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">Development Tutorial</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500 w-full">How to - Blog</span>
+            <span className="text-sm md:text-base font-Poppins text-gray-500">Youtube Playlist</span>
           </div>
         </div>
       </div>
-      <div className="border-t border-gray-300 shadow-sm w-[90%] mb-10 ml-4"></div>
+      <div className="border-t border-gray-300 shadow-sm w-full mb-10 "></div>
      
     <div className="w-full flex justify-center">
         <Icons />

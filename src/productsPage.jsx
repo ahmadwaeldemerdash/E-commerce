@@ -1,8 +1,7 @@
-import { useState } from 'react'
 import Header from "./components/Header.jsx"
 import Footer from './components/footer.jsx'
-import Filters from "./components/filters.jsx"
 import Products from "./components/products.jsx"
+import DemoBreadcrumb from './components/breadcrumb.jsx'
 
 
 function ProductsPage() {
@@ -10,7 +9,8 @@ function ProductsPage() {
   return (
     <>
         <Header/>
-        <Products limit="0" src="products"/>
+        <DemoBreadcrumb />
+        <Products src="products"/>
         <Footer/>
 
     </>

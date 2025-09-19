@@ -1,6 +1,4 @@
 function Icons() {
-    
-    
         return(
                 <svg width="257" height="43" viewBox="0 0 257 43" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <g filter="url(#filter0_dd_35_1051)">

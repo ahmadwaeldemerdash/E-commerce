@@ -1,18 +1,16 @@
-import { useState } from 'react'
 import Header from "./components/Header.jsx"
 import Footer from './components/footer.jsx'
 import Main from './components/main.jsx'
-import SideBar from './components/sidebar.jsx'
+import DemoBreadcrumb from "../src/components/breadcrumb.jsx"
 
 function App() {
 
   return (
     <>
-      <Header/>
-      
+      <Header/>  
+      <DemoBreadcrumb />
       <Main/>
       <Footer/>
-
     </>
   )
 }

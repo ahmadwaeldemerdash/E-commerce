@@ -1,15 +1,17 @@
-import { useEffect, useState } from "react"
 
 import Slider from 'rc-slider';
 import 'rc-slider/assets/index.css'; 
 
-function Filters({selectedCategory, setSelectedCategory, prices, setPriceRange, priceRange, setFilterOpen, filterOpen}) {
+function Filters({setSelectedCategory, prices, setPriceRange, priceRange, setFilterOpen, overlay}) {
    
     function setCategory(category){
         setSelectedCategory(category)
     }
     return( 
-        <aside className="md:sticky top-4 md:flex-col border-2 border-[#EFEFEF] p-6 md:w-[300px] rounded-3xl md:h-[600px] gap-4 flex flex-col w-[350px] min-w-0 h-screen">
+    <div className='flex justify-center md:contents min-w-full m-0 z-100'>
+        {overlay === true ? <div className="fixed top-0 left-0 w-full h-full bg-[#0000004b] z-50">
+        </div> : null}
+        <aside className="z-100 bg-white md:sticky md:flex-col border-2 min-w-full border-[#EFEFEF] p-6 rounded-3xl max-w-[350px] gap-4 flex flex-col h-screen ">
         <div className="flex justify-between">
             <h1 className="font-Oswald text-2xl">Filters</h1>   
 
@@ -113,8 +115,8 @@ function Filters({selectedCategory, setSelectedCategory, prices, setPriceRange, 
 
                         />
                         <div className="flex justify-between font-Satoshi mt-4">
-                            <span className="text-2xl text-black">${priceRange[0]}</span>
-                            <span className="text-2xl text-black">${priceRange[1]}</span>
+                            <span className="text-xl text-black">${priceRange[0]}</span>
+                            <span className="text-xl text-black">${priceRange[1]}</span>
                         </div>
                     </div>
                 </div>
@@ -127,7 +129,7 @@ function Filters({selectedCategory, setSelectedCategory, prices, setPriceRange, 
 
     </aside>
     
-        
+    </div>
     )
 }
 
